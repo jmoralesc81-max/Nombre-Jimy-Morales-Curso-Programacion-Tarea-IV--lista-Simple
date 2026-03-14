@@ -1,0 +1,4 @@
+Este programa se trata de una una lista enlazada en C++ para guardar números que ingresa el usuario. 
+  Cada número se guarda en un nodo nuevo, la idea principal del programa recorre la lista para contar cuántos nodos hay, sumar los valores y calcular el promedio.
+
+Gracias por su atencion ( Jimy Morales )
